@@ -30,26 +30,26 @@ Internet
 ## Services
 
 ```
-┌── home server ────────────────────────────────────┐
+┌── home server ─────────────────────────────────────┐
 │  jellyfin       personal media server             │
 │  llama.cpp      local LLM inference (no cloud)    │
 │  nerva node     cryptocurrency node / mining      │
 │  docker         containerized services            │
-└───────────────────────────────────────────────────┘
+└────────────────────────────────────────────────────┘
 
-┌── action-games.cz ────────────────────────────────┐
+┌── action-games.cz ─────────────────────────────────┐
 │  nginx          reverse proxy + SSL (Let's Encrypt)│
-│  matrix         synapse homeserver                │
-│                 bridges: WhatsApp · Discord ·     │
-│                          Instagram · Google Msgs  │
-│                 federation with external servers  │
-│  element web    matrix web client                 │
-│  amp            game server panel (Minecraft+)    │
-│  grafana        server performance monitoring     │
-│  groupoffice    self-hosted mail server           │
-│  vikunja        self-hosted task management       │
-│  docker         multi-service orchestration       │
-└───────────────────────────────────────────────────┘
+│  matrix         synapse homeserver                 │
+│                 bridges: WhatsApp · Discord ·      │
+│                          Instagram · Google Msgs   │
+│                 federation with external servers   │
+│  element web    matrix web client                  │
+│  amp            game server panel (Minecraft+)     │
+│  grafana        server performance monitoring      │
+│  groupoffice    self-hosted mail server            │
+│  vikunja        self-hosted task management        │
+│  docker         multi-service orchestration        │
+└────────────────────────────────────────────────────┘
 ```
 
 co-hosted with [@KarlBox28](https://github.com/KarlBox28)
