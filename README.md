@@ -4,26 +4,27 @@ Personal and co-hosted server infrastructure for self-hosting services, communic
 
 ## Topology
 
+→ [topology.drawio](topology.drawio) — open in [diagrams.net](https://diagrams.net) or VS Code (Draw.io Integration extension)
+
 ```
-                        Internet
-                            │
-              ┌─────────────┴──────────────┐
-              │                            │
-     ┌────────▼────────┐         ┌─────────▼─────────┐
-     │   Home Server   │         │  action-games.cz   │
-     │    (personal)   │         │  (w/ @KarlBox28)   │
-     └────────┬────────┘         └─────────┬──────────┘
-              │                            │
-     ┌────────▼────────┐         ┌─────────▼──────────┐
-     │   jellyfin      │         │  nginx (rev. proxy) │
-     │   llama.cpp     │         ├────────────────────┤
-     │   docker        │         │  matrix + bridges  │
-     │   nerva node    │         │  amp (game servers)│
-     └─────────────────┘         │  grafana           │
-                                 │  groupoffice (mail)│
-                                 │  vikunja           │
-                                 │  docker            │
-                                 └────────────────────┘
+Internet
+├── Home Server  (personal)
+│   ├── jellyfin
+│   ├── llama.cpp
+│   ├── nerva node
+│   └── docker
+│
+└── action-games.cz  (w/ @KarlBox28)
+    ├── nginx  (reverse proxy + SSL)
+    ├── matrix synapse
+    │   ├── bridges: WhatsApp · Discord · Instagram · Google Msgs
+    │   └── federation
+    ├── element web
+    ├── amp  (game servers)
+    ├── grafana
+    ├── groupoffice  (mail)
+    ├── vikunja
+    └── docker
 ```
 
 ## Services
