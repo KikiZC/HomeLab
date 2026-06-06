@@ -31,10 +31,10 @@ Internet
 
 ```
 ┌── home server ─────────────────────────────────────┐
-│  jellyfin       personal media server             │
-│  llama.cpp      local LLM inference (no cloud)    │
-│  nerva node     cryptocurrency node / mining      │
-│  docker         containerized services            │
+│  jellyfin       personal media server              │
+│  llama.cpp      local LLM inference (no cloud)     │
+│  nerva node     cryptocurrency node / mining       │
+│  docker         containerized services             │
 └────────────────────────────────────────────────────┘
 
 ┌── action-games.cz ─────────────────────────────────┐
